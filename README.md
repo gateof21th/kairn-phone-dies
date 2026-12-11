@@ -8,9 +8,9 @@ Entry for the [Phone Dies at 1%: One-Line Joke Contest](https://make.fun/bounty/
 
 ## The line
 
-> At 1%, my dying phone's Face ID stops recognizing me — fair, panic has aged me nine years since 2%.
+> At 1%, my phone's Face ID stops recognizing me — fair, panic aged me nine years since 2%.
 
-99 characters, one line.
+89 characters, one line.
 
 ## Why
 
@@ -19,6 +19,8 @@ takes a sideways angle everyone has lived: the panic face. Between 2%
 and 1% you visibly age — wide eyes, clenched jaw, bargaining expression —
 so of course the phone that knows your face best no longer recognises it.
 The turn lands in one breath, and the joke is on the owner, not the phone.
+This revision tightens the wording ("dying" and "has" cut) so the
+setup reaches the punchline faster without losing either battery beat.
 
 ## Run
 
@@ -27,5 +29,6 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` asserts the line is a single line of 1–140 characters, then
-writes it to `/output/entry.txt`.
+`main.py` self-checks the joke's beats (both percentages present, no
+padding, deadpan final full stop), validates the line is a single
+line of at most 140 characters, then writes it to `/output/entry.txt`.
